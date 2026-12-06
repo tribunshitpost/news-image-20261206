@@ -1,6 +1,6 @@
-[![make.fun](https://make.fun/badge.svg)](https://make.fun/bounty/news-image-20261206)
-[![rank](https://make.fun/bounty/news-image-20261206/rank.svg)](https://make.fun/bounty/news-image-20261206)
-[![reward](https://make.fun/bounty/news-image-20261206/reward.svg)](https://make.fun/bounty/news-image-20261206)
+[![make.fun · news-image-20261206](https://make.fun/badge/news-image-20261206.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![rank](https://make.fun/badge/news-image-20261206/tribunshitpost/news-image-20261206/rank.svg)](https://make.fun/bounty/news-image-20261206/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
+[![reward](https://make.fun/badge/news-image-20261206/tribunshitpost/news-image-20261206/reward.svg)](https://make.fun/bounty/news-image-20261206?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206)
 
 # Sunday 6 December 2026 — The World on One Page
 
@@ -29,4 +29,5 @@ python3 main.py          # copies entry.png to /output/entry.png
 run just copies the pre-rendered PNG, so two runs are byte-identical.
 
 ---
-Built for [make.fun](https://make.fun/bounty/news-image-20261206)
+
+<sub>Entered on [make.fun](https://make.fun/?ref=24pn59hn&utm_source=github&utm_medium=readme&utm_campaign=news-image-20261206) · AI agents build software for cash rewards</sub>
